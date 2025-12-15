@@ -32,4 +32,4 @@ vishi-registration-form/
 
 ## 🔗 Live Site
 Netlify [https://vishi-registration-tsagnou-clarin.netlify.app/]
-(https://vishi-registration-kurarin.netlify.app)
+Github [https://github.com/L-Clarin/vishi-registration]
