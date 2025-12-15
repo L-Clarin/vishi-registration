@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(to right, #abd1f6, #d9e2ec);
+  font-family: 'times new roman',serif;
+}
+
+.card {
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background-color: #0056b3;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #586b72;
+}
